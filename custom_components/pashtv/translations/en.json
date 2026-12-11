@@ -2,13 +2,38 @@
   "config": {
     "step": {
       "user": {
-        "data": { "url": "Address", "password": "Password" }
+        "data": {
+          "url": "Address",
+          "password": "Password"
+        }
       }
     },
     "error": {
       "cannot_connect": "Couldn't reach Pash TV",
       "invalid_auth": "Wrong password"
     },
-    "abort": { "already_configured": "Pash TV is already set up" }
+    "abort": {
+      "already_configured": "Pash TV is already set up"
+    }
+  },
+  "services": {
+    "set_background": {
+      "name": "Set TV background",
+      "description": "Show a photo or video on the TV's home screen instead of the normal video.",
+      "fields": {
+        "media": {
+          "name": "Media file",
+          "description": "A photo or video from My media. Upload it in the Media panel first."
+        },
+        "url": {
+          "name": "Link",
+          "description": "Or a web link to a photo or video."
+        },
+        "until": {
+          "name": "Until",
+          "description": "When to go back to the normal video. Leave empty to keep it until you remove it."
+        }
+      }
+    }
   }
 }

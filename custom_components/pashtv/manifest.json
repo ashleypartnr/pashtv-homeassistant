@@ -8,6 +8,6 @@
   "documentation": "https://github.com/ashleypartnr/pashtv-homeassistant",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "issue_tracker": "https://github.com/ashleypartnr/pashtv-homeassistant/issues"
 }

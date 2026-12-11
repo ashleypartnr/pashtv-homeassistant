@@ -1,0 +1,15 @@
+set_background:
+  fields:
+    media:
+      selector:
+        media:
+          accept:
+            - image/*
+            - video/*
+    url:
+      selector:
+        text:
+          type: url
+    until:
+      selector:
+        datetime:

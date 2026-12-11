@@ -14,6 +14,7 @@ async def async_setup_entry(hass, entry, async_add_entities):
             ("top_bar-left_side_disney_text", "Disney text", "mdi:castle"),
             ("top_bar-left_side_polynesian_text", "Polynesian text", "mdi:palm-tree"),
             ("top_bar-right_side_text", "Top right text", "mdi:format-text"),
+            ("background-url", "Background link", "mdi:image"),
         )
     )
 

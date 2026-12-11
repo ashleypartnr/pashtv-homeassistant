@@ -5,17 +5,16 @@ from datetime import datetime
 from homeassistant.components.datetime import DateTimeEntity
 from homeassistant.util import dt as dt_util
 
-from . import PashTVEntity
-
-FORMAT = "%Y-%m-%d %H:%M:%S"  # local time, no timezone: what the TV expects
+from . import UNTIL_FORMAT as FORMAT, PashTVEntity
 
 
 async def async_setup_entry(hass, entry, async_add_entities):
     async_add_entities(
-        PashTVCountdown(entry.runtime_data, f"{group}-countdown_end_date_time", name, "mdi:timer-sand")
-        for group, name in (
-            ("countdown", "Countdown"),
-            ("secondary_countdown", "Second countdown"),
+        PashTVCountdown(entry.runtime_data, *args)
+        for args in (
+            ("countdown-countdown_end_date_time", "Countdown", "mdi:timer-sand"),
+            ("secondary_countdown-countdown_end_date_time", "Second countdown", "mdi:timer-sand"),
+            ("background-until", "Background until", "mdi:image-sync"),
         )
     )
 
