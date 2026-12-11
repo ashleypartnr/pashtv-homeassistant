@@ -1,0 +1,13 @@
+{
+  "domain": "pashtv",
+  "name": "Pash TV",
+  "codeowners": [
+    "@ashleypartnr"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/ashleypartnr/pashtv-homeassistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "version": "1.0.0",
+  "issue_tracker": "https://github.com/ashleypartnr/pashtv-homeassistant/issues"
+}

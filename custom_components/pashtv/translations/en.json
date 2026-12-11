@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": { "url": "Address", "password": "Password" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Couldn't reach Pash TV",
+      "invalid_auth": "Wrong password"
+    },
+    "abort": { "already_configured": "Pash TV is already set up" }
+  }
+}
